@@ -5,7 +5,9 @@
 
 <a class="navbar-brand" href="#">СППР </a>
 <div class="navbar-nav">
-    <a class="nav-item nav-link @(controller=="home"?"active":"")" asp-controller="Home" asp-action="Index">КР 1</a>
-    <a class="nav-item nav-link @(controller=="product"?"active":"")" asp-controller="Product" asp-action="Index">Каталог</a>
+    <a class="nav-item nav-link @(controller=="home"?"active":"")" asp-controller="Home" asp-action="Index">КР 2</a>
+    <a class="nav-item nav-link"
+       asp-controller="Product"
+       asp-action="Menu">Каталог</a>
     <a class="nav-item nav-link @(area=="admin"?"active":"")" asp-area="Admin" asp-page="/Index">Администрирование</a>
 </div>
